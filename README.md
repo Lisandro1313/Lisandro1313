@@ -1,71 +1,128 @@
 <h1 align="center">Lisandro Etcheverry</h1>
-<h3 align="center">Full Stack Developer · Desktop & Web Applications · AI & Computer Vision</h3>
+
+<h3 align="center">
+Full Stack Developer · React + TypeScript · Node.js/NestJS · Java/Spring Boot · PostgreSQL
+</h3>
+
+<p align="center">
+  La Plata, Buenos Aires, Argentina
+</p>
 
 ---
 
 ## Sobre mí
 
-Soy **Full-Stack Developer** con experiencia construyendo soluciones completas en Web, Desktop y Mobile, integrando:
+Soy **Full Stack Developer** con experiencia desarrollando aplicaciones web, móviles y sistemas internos de gestión.
 
-- Inteligencia Artificial  
-- Visión por computadora  
-- Aplicaciones de escritorio profesionales  
-- Plataformas educativas, municipales y notariales  
-- Sistemas con roles, auditoría, seguridad y reporting  
+Trabajo principalmente con **React, TypeScript, Node.js/NestJS, Java/Spring Boot, PostgreSQL, Supabase, Prisma, APIs RESTful y Docker**.
 
-Desarrollo productos de principio a fin: **arquitectura**, backend, frontend, UI/UX, bases de datos y optimización.  
-He desarrollado **más de 30 proyectos reales** aplicados a contextos profesionales.
+Me enfoco en construir soluciones completas de principio a fin: relevamiento, diseño funcional, arquitectura, frontend, backend, base de datos, autenticación, dashboards, reportes, despliegue y mejora continua.
+
+Tengo experiencia en proyectos freelance y en soluciones digitales para el ámbito público, especialmente en sistemas de gestión, trazabilidad, automatización administrativa, control operativo y visualización de datos.
 
 ---
 
-## Proyectos Destacados
+## Proyecto destacado
 
-### PsicolaRG — Desktop App (Python + PyQt6)  
-Aplicación profesional para psicólogos: 100% local, cifrado AES-128, SQLite, auditoría de acciones y reportes PDF.
+### SIGAM — Sistema Integral de Gestión Administrativa Municipal
 
-### ChatMun AI — Asistente IA  
-Next.js + TypeScript + Ollama  
-IA local que genera texto, imágenes y videos; interfaz institucional moderna.
+Sistema integral desarrollado para la gestión operativa y administrativa en el ámbito municipal.
 
-### Selfie vs Selfie — Computer Vision  
-OpenCV + MediaPipe + Flask-SocketIO  
-Juego multijugador con reconocimiento de gestos en tiempo real.
+Incluye módulos para:
 
-### Web3 Portfolio Dashboard  
-Dashboard financiero profesional para cripto (React + TypeScript + MongoDB).
+* Gestión de beneficiarios
+* Política alimentaria
+* Depósitos y stock
+* Remitos y movimientos
+* Casos críticos
+* Catastro territorial
+* Dashboards administrativos
+* Reportes y trazabilidad
+* Control de roles y permisos
 
-### EduConnect  
-Plataforma educativa moderna estilo “LinkedIn educativo”.
+**Stack principal:**
 
-### Gestor de Depósitos Municipal  
-Sistema completo de stock, movimientos, remitos y roles.
+* React
+* TypeScript
+* Node.js / NestJS
+* PostgreSQL
+* Prisma / Supabase
+* Material UI
+* APIs RESTful
+* Generación de PDFs
+* Autenticación y control de roles
+
+El foco del proyecto está puesto en mejorar procesos reales de trabajo, centralizar información, facilitar la toma de decisiones y brindar una visualización clara para áreas operativas y de gestión.
+
+---
+
+## Otros proyectos
+
+### Gestor de Depósitos Municipal
+
+Sistema para administración de stock, movimientos, remitos, reportes y control de usuarios por roles.
+
+**Tecnologías:** React, TypeScript, Node.js/NestJS, PostgreSQL, Material UI.
+
+---
+
+### EduConnect
+
+Plataforma educativa moderna orientada a conectar estudiantes, docentes y contenidos digitales.
+
+**Tecnologías:** React, TypeScript, Node.js, APIs RESTful.
+
+---
+
+### Web3 Portfolio Dashboard
+
+Dashboard financiero para seguimiento de activos cripto, métricas y visualización de datos.
+
+**Tecnologías:** React, TypeScript, MongoDB, dashboards y gráficos.
+
+---
+
+### Aplicaciones móviles freelance
+
+Desarrollo de aplicaciones móviles para Android/iOS con funcionalidades como autenticación, geolocalización, notificaciones y conexión con APIs.
+
+**Tecnologías:** React Native, Kotlin, Swift, APIs RESTful.
+
+---
+
+### Automatización y herramientas internas
+
+Desarrollo de herramientas para carga de datos, generación de documentos, reportes, validaciones, gestión administrativa y mejora de procesos operativos.
+
+**Tecnologías:** JavaScript, TypeScript, Python, SQL, Google Apps Script.
 
 ---
 
 ## Tech Stack
 
 ### 🧩 Lenguajes
+
 <table>
   <tr>
-    <td align="center" width="130" style="background:#f9f9fb; padding:18px; border:1px solid #e5e5e5; border-radius:10px;">
+    <td align="center" width="130" style="padding:18px;">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45">
       <br>JavaScript
     </td>
-    <td align="center" width="130" style="background:#f9f9fb; padding:18px; border:1px solid #e5e5e5; border-radius:10px;">
+    <td align="center" width="130" style="padding:18px;">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="45">
       <br>TypeScript
     </td>
-    <td align="center" width="130" style="background:#f9f9fb; padding:18px; border:1px solid #e5e5e5; border-radius:10px;">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45">
-      <br>Python
-    </td>
-    <td align="center" width="130" style="background:#f9f9fb; padding:18px; border:1px solid #e5e5e5; border-radius:10px;">
+    <td align="center" width="130" style="padding:18px;">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45">
       <br>Java
     </td>
-    <td align="center" width="130" style="background:#f9f9fb; padding:18px; border:1px solid #e5e5e5; border-radius:10px;">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" width="45">
-      <br>C#
+    <td align="center" width="130" style="padding:18px;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45">
+      <br>Python
+    </td>
+    <td align="center" width="130" style="padding:18px;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" width="45">
+      <br>Kotlin
     </td>
   </tr>
 </table>
@@ -73,23 +130,49 @@ Sistema completo de stock, movimientos, remitos y roles.
 ---
 
 ### 🎨 Frontend
+
 <table>
   <tr>
-    <td align="center" width="130" style="background:#f9f9fb; padding:18px; border:1px solid #e5e5e5; border-radius:10px;">
+    <td align="center" width="130" style="padding:18px;">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="45">
       <br>React
     </td>
-    <td align="center" width="130" style="background:#f9f9fb; padding:18px; border:1px solid #e5e5e5; border-radius:10px;">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="45">
-      <br>Next.js
+    <td align="center" width="130" style="padding:18px;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="45">
+      <br>TypeScript
     </td>
-    <td align="center" width="130" style="background:#f9f9fb; padding:18px; border:1px solid #e5e5e5; border-radius:10px;">
-      <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="45">
-      <br>Tailwind
+    <td align="center" width="130" style="padding:18px;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45">
+      <br>JavaScript
     </td>
-    <td align="center" width="130" style="background:#f9f9fb; padding:18px; border:1px solid #e5e5e5; border-radius:10px;">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" width="45">
-      <br>Sass
+    <td align="center" width="130" style="padding:18px;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45">
+      <br>HTML5
+    </td>
+    <td align="center" width="130" style="padding:18px;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="45">
+      <br>CSS3
+    </td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td align="center" width="130" style="padding:18px;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original.svg" width="45">
+      <br>Angular
+    </td>
+    <td align="center" width="130" style="padding:18px;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="45">
+      <br>Vite
+    </td>
+    <td align="center" width="130" style="padding:18px;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" width="45">
+      <br>Material UI
+    </td>
+    <td align="center" width="130" style="padding:18px;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" width="45">
+      <br>Bootstrap
     </td>
   </tr>
 </table>
@@ -97,75 +180,116 @@ Sistema completo de stock, movimientos, remitos y roles.
 ---
 
 ### ⚙ Backend
+
 <table>
   <tr>
-    <td align="center" width="130" style="background:#f9f9fb; padding:18px; border:1px solid #e5e5e5; border-radius:10px;">
+    <td align="center" width="130" style="padding:18px;">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="45">
       <br>Node.js
     </td>
-    <td align="center" width="130" style="background:#f9f9fb; padding:18px; border:1px solid #e5e5e5; border-radius:10px;">
+    <td align="center" width="130" style="padding:18px;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" width="45">
+      <br>NestJS
+    </td>
+    <td align="center" width="130" style="padding:18px;">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="45">
       <br>Express
     </td>
-    <td align="center" width="130" style="background:#f9f9fb; padding:18px; border:1px solid #e5e5e5; border-radius:10px;">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" width="45">
-      <br>Flask
+    <td align="center" width="130" style="padding:18px;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" width="45">
+      <br>Spring Boot
     </td>
-    <td align="center" width="130" style="background:#f9f9fb; padding:18px; border:1px solid #e5e5e5; border-radius:10px;">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dot-net/dot-net-original.svg" width="45">
-      <br>.NET
-    </td>
-  </tr>
-</table>
-
----
-
-### 🤖 IA · Computer Vision · Desktop
-<table>
-  <tr>
-    <td align="center" width="130" style="background:#f9f9fb; padding:18px; border:1px solid #e5e5e5; border-radius:10px;">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="45">
-      <br>OpenCV
-    </td>
-    <td align="center" width="130" style="background:#f9f9fb; padding:18px; border:1px solid #e5e5e5; border-radius:10px;">
-      <img src="https://avatars.githubusercontent.com/u/48338820?s=200&v=4" width="45">
-      <br>MediaPipe
-    </td>
-    <td align="center" width="130" style="background:#f9f9fb; padding:18px; border:1px solid #e5e5e5; border-radius:10px;">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/qt/qt-original.svg" width="45">
-      <br>PyQt6 / Qt
-    </td>
-    <td align="center" width="130" style="background:#f9f9fb; padding:18px; border:1px solid #e5e5e5; border-radius:10px;">
-      <img src="https://raw.githubusercontent.com/ollama/ollama/main/docs/public/ollama.png" width="45">
-      <br>Ollama
+    <td align="center" width="130" style="padding:18px;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45">
+      <br>Java
     </td>
   </tr>
 </table>
 
 ---
 
-### 🗄 Bases de Datos
+### 🗄 Bases de datos
+
 <table>
   <tr>
-    <td align="center" width="130" style="background:#f9f9fb; padding:18px; border:1px solid #e5e5e5; border-radius:10px;">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="45">
-      <br>SQLite
-    </td>
-    <td align="center" width="130" style="background:#f9f9fb; padding:18px; border:1px solid #e5e5e5; border-radius:10px;">
+    <td align="center" width="130" style="padding:18px;">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="45">
       <br>PostgreSQL
     </td>
-    <td align="center" width="130" style="background:#f9f9fb; padding:18px; border:1px solid #e5e5e5; border-radius:10px;">
+    <td align="center" width="130" style="padding:18px;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45">
+      <br>MySQL
+    </td>
+    <td align="center" width="130" style="padding:18px;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" width="45">
+      <br>SQLite
+    </td>
+    <td align="center" width="130" style="padding:18px;">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="45">
       <br>MongoDB
+    </td>
+    <td align="center" width="130" style="padding:18px;">
+      <img src="https://www.vectorlogo.zone/logos/supabase/supabase-icon.svg" width="45">
+      <br>Supabase
     </td>
   </tr>
 </table>
 
+---
+
+### 🛠 Herramientas
+
+<table>
+  <tr>
+    <td align="center" width="130" style="padding:18px;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45">
+      <br>Git
+    </td>
+    <td align="center" width="130" style="padding:18px;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45">
+      <br>GitHub
+    </td>
+    <td align="center" width="130" style="padding:18px;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="45">
+      <br>Docker
+    </td>
+    <td align="center" width="130" style="padding:18px;">
+      <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="45">
+      <br>Postman
+    </td>
+    <td align="center" width="130" style="padding:18px;">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="45">
+      <br>VS Code
+    </td>
+  </tr>
+</table>
 
 ---
 
-## Stats
+## Áreas de experiencia
+
+* Desarrollo full stack end-to-end
+* Sistemas administrativos y de gestión
+* Dashboards operativos
+* APIs RESTful
+* Autenticación y control de roles
+* Automatización de procesos
+* Generación de reportes y documentos
+* Bases de datos relacionales
+* UX/UI para productos internos
+* Comunicación con usuarios no técnicos
+
+---
+
+## Actualmente
+
+* Desarrollando y mejorando sistemas internos de gestión municipal.
+* Profundizando en arquitectura full stack, dashboards, trazabilidad y automatización.
+* Buscando nuevos desafíos como Full Stack Developer, Backend Developer o Frontend Developer.
+
+---
+
+## GitHub Stats
 
 <p align="left">
   <img 
@@ -178,12 +302,13 @@ Sistema completo de stock, movimientos, remitos y roles.
 
 ## Contacto
 
-**LinkedIn:**  
+**LinkedIn:**
 https://www.linkedin.com/in/lisandro-etcheverry1/
 
-**Email:**  
-lism.etcheverry@gmail.com
+**Email:**
+[lism.etcheverry@gmail.com](mailto:lism.etcheverry@gmail.com)
 
-**GitHub:**  
+**GitHub:**
 https://github.com/Lisandro1313
+
 
