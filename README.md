@@ -12,13 +12,15 @@ Full Stack Developer · React + TypeScript · Node.js/NestJS · Java/Spring Boot
 
 ## Sobre mí
 
-Soy **Full Stack Developer** con experiencia desarrollando aplicaciones web, móviles y sistemas internos de gestión.
+Trabajo en remoto con equipos de producto de Estados Unidos y Canadá, y construí el sistema con el que la Municipalidad de La Plata gestiona sus programas sociales.
 
-Trabajo principalmente con **React, TypeScript, Node.js/NestJS, Java/Spring Boot, PostgreSQL, Supabase, Prisma, APIs RESTful y Docker**.
+La mayor parte de lo que hago está en repos privados, así que acá va un resumen de 2026:
 
-Me enfoco en construir soluciones completas de principio a fin: relevamiento, diseño funcional, arquitectura, frontend, backend, base de datos, autenticación, dashboards, reportes, despliegue y mejora continua.
+* **Marketplace de servicios (EE. UU., confidencial):** 365 pull requests integrados y más de 610 revisiones de código. Facturación con Stripe, control de concurrencia en PostgreSQL y controles de CI, con Next.js y NestJS.
+* **SaaS inmobiliario (Canadá, confidencial):** pagos, reservas de unidades, webhooks firmados e integraciones con CRMs como Zoho, Pipedrive, Yardi y HubSpot.
+* **SIGAM (Municipalidad de La Plata):** diseño, desarrollo y puesta en producción. Más de 5.400 beneficiarios, 7.600 remitos y 2.000 tests automatizados.
 
-Tengo experiencia en proyectos freelance y en soluciones digitales para el ámbito público, especialmente en sistemas de gestión, trazabilidad, automatización administrativa, control operativo y visualización de datos.
+Uso Claude Code todos los días y sumé lectura de planillas en papel con IA (Gemini y Groq) a un sistema en producción.
 
 ---
 
@@ -285,7 +287,7 @@ Desarrollo de herramientas para carga de datos, generación de documentos, repor
 
 * Desarrollando y mejorando sistemas internos de gestión municipal.
 * Profundizando en arquitectura full stack, dashboards, trazabilidad y automatización.
-* Buscando nuevos desafíos como Full Stack Developer, Backend Developer o Frontend Developer.
+* Buscando puestos full stack o backend, remotos o híbridos en Buenos Aires.
 
 ---
 
