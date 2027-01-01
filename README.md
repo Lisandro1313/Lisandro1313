@@ -8,6 +8,12 @@ Full Stack Developer · React + TypeScript · Node.js/NestJS · Java/Spring Boot
   La Plata, Buenos Aires, Argentina
 </p>
 
+<p align="center">
+  <a href="https://portfolio-lisandro-six.vercel.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/lisandro-etcheverry1/">LinkedIn</a> ·
+  <a href="mailto:lism.etcheverry@gmail.com">Email</a>
+</p>
+
 ---
 
 ## Sobre mí
@@ -21,6 +27,20 @@ La mayor parte de lo que hago está en repos privados, así que acá va un resum
 * **SIGAM (Municipalidad de La Plata):** diseño, desarrollo y puesta en producción. Más de 5.400 beneficiarios, 7.600 remitos y 2.000 tests automatizados.
 
 Uso Claude Code todos los días y sumé lectura de planillas en papel con IA (Gemini y Groq) a un sistema en producción.
+
+<details>
+<summary><b>In English</b></summary>
+<br>
+
+Full stack developer working remotely with product teams in the US and Canada. I also designed and built the system the city of La Plata uses to run its social programs.
+
+* **Services marketplace (US, confidential):** 365 merged pull requests and 610+ code reviews. Stripe billing, PostgreSQL concurrency control and CI checks, with Next.js and NestJS.
+* **Real estate SaaS (Canada, confidential):** payments, unit reservations, signed webhooks and CRM integrations such as Zoho, Pipedrive, Yardi and HubSpot.
+* **SIGAM (City of La Plata):** designed, built and launched. 5,400+ beneficiaries, 7,600 delivery notes and 2,000 automated tests.
+
+Open to full stack or backend roles, remote or hybrid in Buenos Aires.
+
+</details>
 
 ---
 
@@ -55,6 +75,19 @@ Incluye módulos para:
 * Autenticación y control de roles
 
 El foco del proyecto está puesto en mejorar procesos reales de trabajo, centralizar información, facilitar la toma de decisiones y brindar una visualización clara para áreas operativas y de gestión.
+
+---
+
+## Proyectos con código abierto
+
+| Proyecto | Qué es | Tecnologías |
+|---|---|---|
+| [Basas Online](https://github.com/Lisandro1313/basas-online) | Juego de cartas multijugador, con salas por código y bots. El servidor valida cada jugada y no envía las cartas ajenas. | Next.js, TypeScript, Firebase |
+| [Penales Mundial 2026](https://github.com/Lisandro1313/penales-mundial) · [jugar](https://penales-mundial.vercel.app) | Juego de penales con 32 selecciones, grupos y eliminatorias. | JavaScript, Canvas |
+| [Calculadoras Laborales](https://github.com/Lisandro1313/calculadora-aguinaldo) · [probar](https://calculadora-aguinaldo.vercel.app) | Aguinaldo, sueldo neto, vacaciones y más, para Argentina. | Next.js, TypeScript |
+| [CrimeGrid](https://github.com/Lisandro1313/CrimeGrid) | Acertijos de lógica: 17 casos, cada uno con una única solución comprobada por un programa. | React Native, Expo |
+| [Tarot y Horóscopo Diario](https://github.com/Lisandro1313/tarot-horoscopo-diario) | App móvil que funciona sin conexión. | React Native, TypeScript |
+| [Oficio](https://github.com/Lisandro1313/oficio-app) | Prototipo de una red de oficios para La Plata, con datos de ejemplo. | Next.js, Tailwind CSS |
 
 ---
 
@@ -140,12 +173,12 @@ Desarrollo de herramientas para carga de datos, generación de documentos, repor
       <br>React
     </td>
     <td align="center" width="130" style="padding:18px;">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="45">
-      <br>TypeScript
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="45">
+      <br>Next.js
     </td>
     <td align="center" width="130" style="padding:18px;">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="45">
-      <br>JavaScript
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="45">
+      <br>React Native
     </td>
     <td align="center" width="130" style="padding:18px;">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="45">
@@ -202,8 +235,8 @@ Desarrollo de herramientas para carga de datos, generación de documentos, repor
       <br>Spring Boot
     </td>
     <td align="center" width="130" style="padding:18px;">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="45">
-      <br>Java
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" width="45">
+      <br>PHP / Laravel
     </td>
   </tr>
 </table>
@@ -294,7 +327,8 @@ Desarrollo de herramientas para carga de datos, generación de documentos, repor
 ## GitHub Stats
 
 <p align="left">
-  <img 
+  <img
+    alt="Lenguajes más usados en los repositorios públicos"
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lisandro1313&layout=compact&theme=default"
     width="380"
   />
@@ -304,13 +338,7 @@ Desarrollo de herramientas para carga de datos, generación de documentos, repor
 
 ## Contacto
 
-**LinkedIn:**
-https://www.linkedin.com/in/lisandro-etcheverry1/
-
-**Email:**
-[lism.etcheverry@gmail.com](mailto:lism.etcheverry@gmail.com)
-
-**GitHub:**
-https://github.com/Lisandro1313
-
-
+* **LinkedIn:** [lisandro-etcheverry1](https://www.linkedin.com/in/lisandro-etcheverry1/)
+* **Email:** [lism.etcheverry@gmail.com](mailto:lism.etcheverry@gmail.com)
+* **GitHub:** [Lisandro1313](https://github.com/Lisandro1313)
+* **Portfolio y CV:** [portfolio-lisandro-six.vercel.app](https://portfolio-lisandro-six.vercel.app/)
