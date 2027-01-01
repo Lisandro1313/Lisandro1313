@@ -48,7 +48,14 @@ This code is private too, so here's what was going wrong and what I did:
 - **Inventory that doesn't match the CRM.** I fixed syncing with Zoho, Pipedrive, Yardi, HubSpot and Salesforce.
 - **Migrations that break when merged.** I added checks that build the database from scratch on every pull request.
 
-## More code to read and try
+## More projects
+
+| | |
+|---|---|
+| <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/zombolito.webp" alt="Zombolito cover" width="100%"><br>**Zombolito** ([play](https://zombolito.vercel.app))<br>Browser game with waves of zombies and creatures from Argentine folklore, solo or online co-op.<br>`JavaScript` `Canvas` `WebRTC` | <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/school.webp" alt="Student dashboard" width="100%"><br>**Online school**<br>Courses, live classes, quizzes and certificates. Payments are checked again with Mercado Pago before giving access.<br>`React` `Node.js` `Socket.IO` |
+| <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/hr.webp" alt="HR dashboard" width="100%"><br>**HR system**<br>Employee files, leave requests and a log of every change. Each person only sees the companies assigned to them.<br>`Node.js` `Express` `PostgreSQL` | <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/misfinanzas.webp" alt="Mis Finanzas dashboard" width="100%"><br>**Mis Finanzas**<br>Shows how much of your money is really free to spend. Balances are added up from every movement, never stored. 112 tests.<br>`Next.js` `PostgreSQL` `Prisma` |
+
+## Code to read and try
 
 - **[Basas Online](https://github.com/Lisandro1313/basas-online)** ([play](https://basas-online.vercel.app/practica)): real-time multiplayer card game where the server validates every move.
 - **[Reservation Payments](https://github.com/Lisandro1313/reservation-payments)**: 50 people reserve the same unit at once and only one gets it. A study example with 44 tests against a real database.
