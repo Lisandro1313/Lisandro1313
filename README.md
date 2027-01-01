@@ -16,6 +16,8 @@ Most of my code is private, so here's what was going wrong and what I did:
 
 ## Code to read and try
 
+**[Reservation Payments](https://github.com/Lisandro1313/reservation-payments)**: 50 people reserve the same unit at once and only one gets it, even when payment events repeat or arrive late. A study example with 44 tests against a real database. `NestJS` `PostgreSQL` `Docker`
+
 | | |
 |---|---|
 | <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/basas.webp" alt="Basas Online table" width="380"><br>**[Basas Online](https://github.com/Lisandro1313/basas-online)** · [play](https://basas-online.vercel.app/practica)<br>Real-time multiplayer card game. The server validates every move.<br>`Next.js` `TypeScript` `Firebase` | <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/penales.webp" alt="A match in Penales Mundial 2026" width="380"><br>**[Penales Mundial 2026](https://github.com/Lisandro1313/penales-mundial)** · [play](https://penales-mundial.vercel.app)<br>Penalty shootouts: 32 teams, groups and knockouts, no game engine.<br>`JavaScript` `Canvas` |
