@@ -4,9 +4,43 @@
 
 [Portfolio and CV](https://portfolio-lisandro-six.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/lisandro-etcheverry1/) · [lism.etcheverry@gmail.com](mailto:lism.etcheverry@gmail.com)
 
-## Problems I've had to solve
+## What I've spent the most time on
 
-Most of my code is private, so here's what was going wrong and what I did:
+### SIGAM
+
+<img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/sigam-warehouses.webp" alt="SIGAM warehouse board, with deliveries per month and overdue notes" width="100%">
+
+Runs food deliveries to community kitchens from start to finish: stock in two warehouses, schedules, delivery notes, drivers, reports and an audit log. Stock is taken off only if there is enough left, inside one transaction, so the same goods can't be promised twice.
+
+1,400+ commits · 150 data models · 2,300+ backend tests · `NestJS` `PostgreSQL` `Prisma` `React`
+
+<img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/sigam-schedule.webp" alt="SIGAM weekly delivery schedule" width="49%"> <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/sigam-stock.webp" alt="SIGAM stock screen with low stock alerts" width="49%">
+
+<sub>Private code. The screenshots use made-up data.</sub>
+
+### Zombie survival game
+
+<img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/zombie-house.webp" alt="Inside of a house in the zombie game, seen from above" width="100%">
+
+3D survival set in Argentina, solo or co-op: looting, crafting, building, and neighbors with their own routines. The simulation runs separately from what you see on screen, so it can be tested without opening the game.
+
+1,800+ commits · 480+ test scripts · `Godot` `GDScript` `Blender`
+
+<img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/zombie-street.webp" alt="A neighborhood street with a bus in the zombie game" width="49%"> <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/zombie-inventory.webp" alt="Inventory and shop receipt in the zombie game" width="49%">
+
+<sub>Private code, in development.</sub>
+
+### [CatDog](https://github.com/Lisandro1313/catdog)
+
+<img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/catdog.webp" alt="CatDog home page with the next dinner and a booking button" width="100%">
+
+Website and admin panel for a house that hosts 15-seat dinners. Guests book, pay, get their confirmation and pick a seat. It also has a waiting list, automatic emails and table games for the night of the dinner.
+
+200+ commits · `Next.js` `PostgreSQL` `Prisma` `Mercado Pago`
+
+## Problems I've had to solve for clients
+
+This code is private too, so here's what was going wrong and what I did:
 
 - **Payment events that arrive late, twice or out of order.** I built Stripe subscription billing that doesn't rely on event order.
 - **Two processes touching the same record.** I removed race conditions with PostgreSQL locks, tested against a real database.
@@ -14,16 +48,12 @@ Most of my code is private, so here's what was going wrong and what I did:
 - **Inventory that doesn't match the CRM.** I fixed syncing with Zoho, Pipedrive, Yardi, HubSpot and Salesforce.
 - **Migrations that break when merged.** I added checks that build the database from scratch on every pull request.
 
-## Code to read and try
+## More code to read and try
 
-**[Reservation Payments](https://github.com/Lisandro1313/reservation-payments)**: 50 people reserve the same unit at once and only one gets it, even when payment events repeat or arrive late. A study example with 44 tests against a real database. `NestJS` `PostgreSQL` `Docker`
-
-| | |
-|---|---|
-| <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/basas.webp" alt="Basas Online table" width="380"><br>**[Basas Online](https://github.com/Lisandro1313/basas-online)** · [play](https://basas-online.vercel.app/practica)<br>Real-time multiplayer card game. The server validates every move.<br>`Next.js` `TypeScript` `Firebase` | <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/penales.webp" alt="A match in Penales Mundial 2026" width="380"><br>**[Penales Mundial 2026](https://github.com/Lisandro1313/penales-mundial)** · [play](https://penales-mundial.vercel.app)<br>Penalty shootouts: 32 teams, groups and knockouts, no game engine.<br>`JavaScript` `Canvas` |
-| <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/calculadoras.webp" alt="Labor calculators" width="380"><br>**[Labor Calculators](https://github.com/Lisandro1313/calculadora-aguinaldo)** · [try it](https://calculadora-aguinaldo.vercel.app)<br>Argentine labor law calculators, with tests for the edge cases.<br>`Next.js` `TypeScript` | <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/marina.webp" alt="Marina store" width="380"><br>**[Marina](https://github.com/Lisandro1313/marina)**<br>Online store. Prices and stock are checked on the server.<br>`Next.js` `MongoDB` |
-
-Also: [Small Business Ledger](https://github.com/Lisandro1313/frontend-finanzas) (sales and expenses, two APIs and a web app), [CrimeGrid](https://github.com/Lisandro1313/CrimeGrid) (logic puzzles, each proven to have a single solution) and [Turnero](https://github.com/Lisandro1313/turneroMunicipal) (real-time visitor queue).
+- **[Basas Online](https://github.com/Lisandro1313/basas-online)** ([play](https://basas-online.vercel.app/practica)): real-time multiplayer card game where the server validates every move.
+- **[Reservation Payments](https://github.com/Lisandro1313/reservation-payments)**: 50 people reserve the same unit at once and only one gets it. A study example with 44 tests against a real database.
+- **[Penales Mundial 2026](https://github.com/Lisandro1313/penales-mundial)** ([play](https://penales-mundial.vercel.app)): penalty shootouts in plain JavaScript and Canvas.
+- **[Labor Calculators](https://github.com/Lisandro1313/calculadora-aguinaldo)** ([try it](https://calculadora-aguinaldo.vercel.app)): Argentine labor law, with tests for the edge cases.
 
 Open to full stack or backend roles and contract work, remote (UTC-3) or hybrid in Buenos Aires.
 
@@ -33,7 +63,13 @@ Open to full stack or backend roles and contract work, remote (UTC-3) or hybrid 
 
 **Desarrollador full stack.** Trabajo en remoto con equipos de producto de Estados Unidos y Canadá. Hago cobros con Stripe, integraciones y backends con NestJS y PostgreSQL, y pantallas con React y Next.js.
 
-Casi todo mi trabajo está en repos privados, así que cuento qué pasaba y qué hice.
+**A lo que más tiempo le dediqué**
+
+- **SIGAM:** maneja de punta a punta la entrega de alimentos a comedores, con stock, cronogramas, remitos, choferes y reportes.
+- **Juego de supervivencia zombie:** en 3D, ambientado en Argentina, solo o con amigos. En desarrollo.
+- **CatDog:** reservas, pagos y panel de administración de una casa que hace cenas para 15 personas.
+
+**Problemas que resolví para clientes**
 
 - **Avisos de pago que llegan tarde, repetidos o desordenados.** Desarrollé la facturación por suscripción con Stripe sin depender del orden en que llega cada aviso.
 - **Dos procesos que tocan el mismo registro a la vez.** Eliminé las condiciones de carrera con bloqueos de PostgreSQL, y las cubrí con tests sobre una base real.
