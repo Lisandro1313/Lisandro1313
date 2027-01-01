@@ -1,16 +1,16 @@
 # Lisandro Etcheverry
 
-**Full stack developer.** I work remotely with product teams in the US and Canada. I build Stripe billing, integrations and backends with NestJS and PostgreSQL, and interfaces with React and Next.js.
+**Full stack developer.** I work remotely with product teams in the US and Canada. I build Stripe billing, integrations and backends with NestJS and PostgreSQL, and interfaces with React and Next.js. On a US services marketplace I've merged 365 pull requests and reviewed 610+ from teammates.
 
 [Portfolio and CV](https://portfolio-lisandro-six.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/lisandro-etcheverry1/) · [lism.etcheverry@gmail.com](mailto:lism.etcheverry@gmail.com)
 
-## What I've spent the most time on
+## Main projects
 
 ### SIGAM
 
 <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/sigam-warehouses.webp" alt="SIGAM warehouse board, with deliveries per month and overdue notes" width="100%">
 
-Runs food deliveries to community kitchens from start to finish: stock in two warehouses, schedules, delivery notes, drivers, reports and an audit log. Stock is taken off only if there is enough left, inside one transaction, so the same goods can't be promised twice.
+Runs food deliveries to community kitchens from start to finish: stock in two warehouses, schedules, delivery notes, drivers, reports and an audit log. Stock is deducted only when enough is available, inside one transaction, so the same goods can't be promised twice.
 
 1,400+ commits · 150 data models · 2,300+ backend tests · `NestJS` `PostgreSQL` `Prisma` `React`
 
@@ -58,7 +58,7 @@ This code is private too, so here's what was going wrong and what I did:
 
 ## Code to read and try
 
-- **[Reservation Payments](https://github.com/Lisandro1313/reservation-payments)**: 50 people reserve the same unit at once and only one gets it. A study example with 44 tests against a real database.
+- **[Reservation Payments](https://github.com/Lisandro1313/reservation-payments)**: 50 people reserve the same unit at once and only one gets it. A study example with 47 tests against a real database.
 - **[Labor Calculators](https://github.com/Lisandro1313/calculadora-aguinaldo)** ([try it](https://calculadora-aguinaldo.vercel.app)): Argentine labor law, with tests for the edge cases.
 
 Open to full stack or backend roles and contract work, remote (UTC-3) or hybrid in Buenos Aires.
