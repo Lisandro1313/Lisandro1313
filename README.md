@@ -52,14 +52,13 @@ This code is private too, so here's what was going wrong and what I did:
 
 | | |
 |---|---|
+| <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/basas.webp" alt="Basas Online table in the middle of a hand" width="100%"><br>**[Basas Online](https://github.com/Lisandro1313/basas-online)** ([play](https://basas-online.vercel.app/practica))<br>Real-time multiplayer card game. The server validates every move and never sends other players' cards.<br>`Next.js` `TypeScript` `Firebase` | <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/penales.webp" alt="A penalty about to be taken" width="100%"><br>**[Penales Mundial 2026](https://github.com/Lisandro1313/penales-mundial)** ([play](https://penales-mundial.vercel.app))<br>Penalty shootouts, with no game engine.<br>`JavaScript` `Canvas` |
 | <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/zombolito.webp" alt="Zombolito cover" width="100%"><br>**Zombolito** ([play](https://zombolito.vercel.app))<br>Browser game with waves of zombies and creatures from Argentine folklore, solo or online co-op.<br>`JavaScript` `Canvas` `WebRTC` | <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/school.webp" alt="Student dashboard" width="100%"><br>**Online school**<br>Courses, live classes, quizzes and certificates. Payments are checked again with Mercado Pago before giving access.<br>`React` `Node.js` `Socket.IO` |
 | <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/hr.webp" alt="HR dashboard" width="100%"><br>**HR system**<br>Employee files, leave requests and a log of every change. Each person only sees the companies assigned to them.<br>`Node.js` `Express` `PostgreSQL` | <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/misfinanzas.webp" alt="Mis Finanzas dashboard" width="100%"><br>**Mis Finanzas**<br>Shows how much of your money is really free to spend. Balances are added up from every movement, never stored. 112 tests.<br>`Next.js` `PostgreSQL` `Prisma` |
 
 ## Code to read and try
 
-- **[Basas Online](https://github.com/Lisandro1313/basas-online)** ([play](https://basas-online.vercel.app/practica)): real-time multiplayer card game where the server validates every move.
 - **[Reservation Payments](https://github.com/Lisandro1313/reservation-payments)**: 50 people reserve the same unit at once and only one gets it. A study example with 44 tests against a real database.
-- **[Penales Mundial 2026](https://github.com/Lisandro1313/penales-mundial)** ([play](https://penales-mundial.vercel.app)): penalty shootouts in plain JavaScript and Canvas.
 - **[Labor Calculators](https://github.com/Lisandro1313/calculadora-aguinaldo)** ([try it](https://calculadora-aguinaldo.vercel.app)): Argentine labor law, with tests for the edge cases.
 
 Open to full stack or backend roles and contract work, remote (UTC-3) or hybrid in Buenos Aires.
