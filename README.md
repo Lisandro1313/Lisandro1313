@@ -10,7 +10,7 @@
 
 <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/sigam-warehouses.webp" alt="SIGAM warehouse board, with deliveries per month and overdue notes" width="100%">
 
-Runs food deliveries to community kitchens from start to finish: stock in two warehouses, schedules, delivery notes, drivers, reports and an audit log. Stock is deducted only when enough is available, inside one transaction, so the same goods can't be promised twice.
+Runs food deliveries to community kitchens from start to finish: stock in two warehouses, schedules, delivery notes, drivers, reports and an audit log. Confirming a delivery claims it first and takes stock only if there is enough, so two clicks can't move it twice ([read the case](https://portfolio-lisandro-six.vercel.app/double-click.html)).
 
 1,400+ commits · 150 data models · 2,300+ backend tests · `NestJS` `PostgreSQL` `Prisma` `React`
 
@@ -34,11 +34,11 @@ Runs food deliveries to community kitchens from start to finish: stock in two wa
 
 <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/catdog.webp" alt="CatDog home page with the next dinner and a booking button" width="100%">
 
-Website and admin panel for a house that hosts 15-seat dinners. Guests book, pay, get their confirmation and pick a seat. It also has a waiting list, automatic emails and table games for the night of the dinner.
+Website and admin panel for a house that hosts 15-seat dinners. Guests book, pay, get their confirmation and pick a seat. It also has a waiting list, automatic emails and board games for the night of the dinner.
 
 200+ commits · `Next.js` `PostgreSQL` `Prisma` `Mercado Pago`
 
-## Problems I've had to solve for clients
+## Problems I've solved for clients
 
 This code is private too, so here's what was going wrong and what I did:
 
@@ -52,16 +52,16 @@ This code is private too, so here's what was going wrong and what I did:
 
 | | |
 |---|---|
-| <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/basas.webp" alt="Basas Online table in the middle of a hand" width="100%"><br>**[Basas Online](https://github.com/Lisandro1313/basas-online)** ([play](https://basas-online.vercel.app/practica))<br>Real-time multiplayer card game. The server validates every move and never sends other players' cards.<br>`Next.js` `TypeScript` `Firebase` | <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/penales.webp" alt="A penalty about to be taken" width="100%"><br>**[Penales Mundial 2026](https://github.com/Lisandro1313/penales-mundial)** ([play](https://penales-mundial.vercel.app))<br>Penalty shootouts, with no game engine.<br>`JavaScript` `Canvas` |
-| <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/zombolito.webp" alt="Zombolito cover" width="100%"><br>**Zombolito** ([play](https://zombolito.vercel.app))<br>Browser game with waves of zombies and creatures from Argentine folklore, solo or online co-op.<br>`JavaScript` `Canvas` `WebRTC` | <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/school.webp" alt="Student dashboard" width="100%"><br>**Online school**<br>Courses, live classes, quizzes and certificates. Payments are checked again with Mercado Pago before giving access.<br>`React` `Node.js` `Socket.IO` |
-| <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/hr.webp" alt="HR dashboard" width="100%"><br>**HR system**<br>Employee files, leave requests and a log of every change. Each person only sees the companies assigned to them.<br>`Node.js` `Express` `PostgreSQL` | <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/misfinanzas.webp" alt="Mis Finanzas dashboard" width="100%"><br>**Mis Finanzas**<br>Shows how much of your money is really free to spend. Balances are added up from every movement, never stored. 112 tests.<br>`Next.js` `PostgreSQL` `Prisma` |
+| <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/basas.webp" alt="Basas Online table in the middle of a hand" width="100%"><br>**[Basas Online](https://github.com/Lisandro1313/basas-online)** ([play against bots](https://basas-online.vercel.app/practica), [read the case](https://portfolio-lisandro-six.vercel.app/basas.html))<br>Real-time multiplayer card game. The server validates every move and never sends other players' cards.<br>`Next.js` `TypeScript` `Firebase` | <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/penales.webp" alt="A penalty about to be taken" width="100%"><br>**[Penales Mundial 2026](https://github.com/Lisandro1313/penales-mundial)** ([play](https://penales-mundial.vercel.app))<br>Penalty shootouts, with no game engine.<br>`JavaScript` `Canvas` |
+| <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/zombolito.webp" alt="Zombolito cover" width="100%"><br>**Zombolito** ([play](https://zombolito.vercel.app))<br>Browser game with waves of zombies and creatures from Argentine folklore, solo or online co-op.<br>`JavaScript` `Canvas` `WebRTC` | <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/school.webp" alt="Student dashboard" width="100%"><br>**Online school**<br>Courses, live classes, quizzes and certificates. Payments are confirmed with Mercado Pago before the student gets access.<br>`React` `Node.js` `Socket.IO` |
+| <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/hr.webp" alt="HR dashboard" width="100%"><br>**HR system**<br>Employee files, leave requests and a log of every change. Each person only sees the companies assigned to them.<br>`Node.js` `Express` `PostgreSQL` | <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/misfinanzas.webp" alt="Mis Finanzas dashboard" width="100%"><br>**Mis Finanzas**<br>Shows how much of your money is really free to spend. Balances are calculated from every transaction, never stored. 112 tests.<br>`Next.js` `PostgreSQL` `Prisma` |
 
 ## Code to read and try
 
 - **[Reservation Payments](https://github.com/Lisandro1313/reservation-payments)**: 50 people reserve the same unit at once and only one gets it. A study example with 47 tests against a real database.
 - **[Labor Calculators](https://github.com/Lisandro1313/calculadora-aguinaldo)** ([try it](https://calculadora-aguinaldo.vercel.app)): Argentine labor law, with tests for the edge cases.
 
-Open to full stack or backend roles and contract work, remote (UTC-3) or hybrid in Buenos Aires.
+Available now. Open to full stack or backend roles and contract work, remote (UTC-3) or hybrid in Buenos Aires.
 
 <details>
 <summary><b>En español</b></summary>
