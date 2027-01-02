@@ -30,13 +30,15 @@ Runs food deliveries to community kitchens from start to finish: stock in two wa
 
 <sub>Private code, in development.</sub>
 
-### [CatDog](https://github.com/Lisandro1313/catdog)
+### CatDog
 
 <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/catdog.webp" alt="CatDog home page with the next dinner and a booking button" width="100%">
 
 Website and admin panel for a house that hosts 15-seat dinners. Guests book, pay, get their confirmation and pick a seat. It also has a waiting list, automatic emails and board games for the night of the dinner.
 
 200+ commits · `Next.js` `PostgreSQL` `Prisma` `Mercado Pago`
+
+<sub>Private code. The screenshot uses made-up data.</sub>
 
 ## Problems I've solved for clients
 
