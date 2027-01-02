@@ -32,13 +32,15 @@ Runs food deliveries to community kitchens from start to finish: stock in two wa
 
 ### [CatDog](https://github.com/Lisandro1313/catdog-bookings)
 
-<img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/catdog.webp" alt="CatDog home page with the next dinner and a booking button" width="100%">
+<img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/catdog-night.webp" alt="CatDog guest list at the door, with seats, allergies and who has arrived" width="100%">
 
 Website and admin panel for a house that hosts 15-seat dinners. Guests book, pay, get their confirmation and pick a seat. It also has a waiting list, automatic emails and board games for the night of the dinner.
 
 200+ commits · `Next.js` `PostgreSQL` `Prisma` `Mercado Pago`
 
-<sub>Public copy without business data. The screenshot uses made-up data.</sub>
+<img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/catdog-plan.webp" alt="CatDog seating plan for the kitchen" width="49%"> <img src="https://raw.githubusercontent.com/Lisandro1313/portfolio-lisandro/main/img/catdog-seats.webp" alt="CatDog page where a guest picks a seat" width="49%">
+
+<sub>Public copy without business data. The screenshots use made-up data.</sub>
 
 ## Problems I've solved for clients
 
